@@ -1,0 +1,1 @@
+public enum ToolType { None, MagnifyingGlass, Knife, Tape }
