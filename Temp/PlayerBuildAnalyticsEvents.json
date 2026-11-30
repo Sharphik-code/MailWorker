@@ -1,0 +1,32 @@
+{
+  "player_build_data": [
+    {
+      "type": "playerBuildTimingData",
+      "msg": {
+        "build_event_id": "2c5eeec30a58770458ec3aff5ff17d89",
+        "build_player": 9046,
+        "preprocess_player": 242,
+        "produce_player_script_assemblies": 1530,
+        "build_scripts_dlls": 9,
+        "writing_asset_files": 1373,
+        "postprocess_built_player": 4220,
+        "node_summary_table": [
+          {
+            "name": "UnityLinker.exe",
+            "duration": 1782
+          }
+        ]
+      },
+      "version": 1
+    },
+    {
+      "type": "unityLinkerData",
+      "msg": {
+        "build_event_id": "2c5eeec30a58770458ec3aff5ff17d89",
+        "node_executed": true,
+        "option_rule_set": "Copy"
+      },
+      "version": 1
+    }
+  ]
+}

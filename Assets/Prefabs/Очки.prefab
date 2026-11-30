@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 1672686785841609215}
   - component: {fileID: 5842694594186426946}
   - component: {fileID: 2080342473482080685}
+  - component: {fileID: 9100000000002003}
   m_Layer: 0
   m_Name: "\u041E\u0447\u043A\u0438"
   m_TagString: Untagged
@@ -32,7 +33,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 2, y: 2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -115,8 +116,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 0.6873073, z: 1.0432892}
-  m_Center: {x: 0, y: -0.15634677, z: 0.010614018}
+  m_Size: {x: 0.5161716, y: 0.33719742, z: 0.12572333}
+  m_Center: {x: -0.008613765, y: -0.15845233, z: -0.018584251}
 --- !u!114 &520697342839744954
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -136,6 +137,11 @@ MonoBehaviour:
   visualScale: 1
   disablePhysicsWhileDragging: 1
   lockTumbling: 1
+  audioSource: {fileID: 0}
+  pickupSound: {fileID: 0}
+  dropSound: {fileID: 0}
+  dropImpactSpeed: 1.5
+  dropSoundCooldown: 0.15
 --- !u!54 &1672686785841609215
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -197,3 +203,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BoxItem
   ItemName: Glases
   SourceBox: {fileID: 0}
+--- !u!114 &9100000000002003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1127621254038669395}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1c2d3e4f5a60718293a4b5c6d7e8f91, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BoxItemDescription
+  description: "\u041D\u0443\u0436\u043D\u044B \u0434\u043B\u044F \u0443\u043B\u0443\u0447\u0448\u0435\u043D\u0438\u044F
+    \u0437\u0440\u0435\u043D\u0438\u044F"
+  selectedOutlineColor: {r: 0.2, g: 0.8, b: 1, a: 1}
+  requireAlignedCamera: 1
+  closeOnSecondClick: 1
+  closeOnCameraRotate: 1

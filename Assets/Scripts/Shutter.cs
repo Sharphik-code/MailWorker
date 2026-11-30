@@ -6,11 +6,20 @@ public class Shutter : MonoBehaviour
     public Vector3 closedOffset = new Vector3(0, -3, 0);
     public float speed = 5f;
 
+    [Header("Звуки")]
+    public AudioSource audioSource;
+    public AudioClip closeSound;
+
     private Vector3 _openPos;
     private Vector3 _closedPos;
     private Vector3 _targetPos;
     private bool _isMoving = false;
     private System.Action _onReachTarget;
+
+    void Awake()
+    {
+        audioSource = GameSounds.Resolve(audioSource, this);
+    }
 
     void Start()
     {
@@ -35,6 +44,12 @@ public class Shutter : MonoBehaviour
         }
     }
 
-    public void Close(System.Action onClosed) { _targetPos = _closedPos; _isMoving = true; _onReachTarget = onClosed; }
+    public void Close(System.Action onClosed)
+    {
+        GameSounds.Play(closeSound, audioSource, transform);
+        _targetPos = _closedPos;
+        _isMoving = true;
+        _onReachTarget = onClosed;
+    }
     public void Open(System.Action onOpened) { _targetPos = _openPos; _isMoving = true; _onReachTarget = onOpened; }
 }

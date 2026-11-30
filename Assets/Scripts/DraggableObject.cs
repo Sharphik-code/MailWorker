@@ -19,6 +19,13 @@ public class DraggableObject : MonoBehaviour
     public bool disablePhysicsWhileDragging = true;
     public bool lockTumbling = true;
 
+    [Header("Звуки")]
+    public AudioSource audioSource;
+    public AudioClip pickupSound;
+    public AudioClip dropSound;
+    public float dropImpactSpeed = 1.5f;
+    public float dropSoundCooldown = 0.15f;
+
     public static bool IsDragging { get; private set; }
     public bool IsBeingDragged => _isDragging;
     public Transform Visual => _visual;
@@ -34,9 +41,12 @@ public class DraggableObject : MonoBehaviour
     private bool _trueOrigIsKinematic;
     private bool _trueOrigUseGravity;
     private bool _trueOrigDetectCollisions;
+    private float _lastDropSoundTime = -100f;
 
     void Awake()
     {
+        audioSource = GameSounds.Resolve(audioSource, this);
+
         _rb = GetComponent<Rigidbody>();
         if (_rb == null)
         {
@@ -75,6 +85,8 @@ public class DraggableObject : MonoBehaviour
         _isDragging = true;
         _pendingRelease = false;
         IsDragging = true;
+
+        GameSounds.Play(pickupSound, audioSource, transform);
 
         Camera cam = Camera.main;
         if (cam != null)
@@ -164,6 +176,16 @@ public class DraggableObject : MonoBehaviour
             return;
         }
         ReleaseDrag();
+    }
+
+    void OnCollisionEnter(Collision collision)
+    {
+        if (_isDragging || dropSound == null) return;
+        if (collision.relativeVelocity.magnitude < dropImpactSpeed) return;
+        if (Time.time - _lastDropSoundTime < dropSoundCooldown) return;
+
+        _lastDropSoundTime = Time.time;
+        GameSounds.Play(dropSound, audioSource, transform);
     }
 
     void BeginPendingRelease()

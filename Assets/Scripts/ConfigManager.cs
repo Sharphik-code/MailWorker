@@ -57,11 +57,7 @@ public class ConfigManager : MonoBehaviour
         if (Config.Shipping == null) Config.Shipping = new ShippingConfig();
         if (Config.Items == null) Config.Items = new ItemEntry[0];
         if (Config.NPCs == null) Config.NPCs = new NpcEntry[0];
-        if (Config.Laws == null) Config.Laws = new LawEntry[0];
-
-        foreach (var law in Config.Laws)
-            if (law != null && law.itemsToDiscard == null)
-                law.itemsToDiscard = new string[0];
+        if (Config.VisitorTextures == null) Config.VisitorTextures = new string[0];
     }
 
     private void CreateDefaultConfig()

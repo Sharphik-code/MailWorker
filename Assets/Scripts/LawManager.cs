@@ -9,18 +9,24 @@ using UnityEngine.UI;
 public class LawData
 {
     public string title = "Закон";
-    [TextArea(1, 4)] public string description = "";
 
     [Tooltip("Имена предметов, которые нужно ВЫБРОСИТЬ в мусорку")]
-    public string[] itemsToDiscard;
+    public string[] itemsToDiscard = new string[0];
+}
+
+[Serializable]
+public class ShiftLawSet
+{
+    public int shift = 1;
+    public List<LawData> laws = new List<LawData>();
 }
 
 public class LawManager : MonoBehaviour
 {
     public static LawManager Instance { get; private set; }
 
-    [Header("Пул возможных законов (из чего выбирать)")]
-    public List<LawData> lawPool = new List<LawData>();
+    [Header("Законы по сменам (на смене Y активно Y * 2 законов)")]
+    public List<ShiftLawSet> lawsByShift = new List<ShiftLawSet>();
 
     [Header("UI")]
     [Tooltip("Текст, куда выводится список активных законов")]
@@ -31,7 +37,7 @@ public class LawManager : MonoBehaviour
     public ShiftTimer shiftTimer;
 
     private readonly List<LawData> _activeLaws = new List<LawData>();
-    private readonly List<LawData> _pool = new List<LawData>();
+    private readonly Dictionary<int, List<LawData>> _lawsByShift = new Dictionary<int, List<LawData>>();
 
     public IReadOnlyList<LawData> ActiveLaws => _activeLaws;
 
@@ -41,31 +47,25 @@ public class LawManager : MonoBehaviour
     {
         if (Instance != null && Instance != this) { Destroy(gameObject); return; }
         Instance = this;
-        BuildPool();
+        BuildLawsByShift();
     }
 
-    void BuildPool()
+    void BuildLawsByShift()
     {
-        _pool.Clear();
+        _lawsByShift.Clear();
 
-        GameConfig config = ConfigManager.Instance != null ? ConfigManager.Instance.Config : null;
-        if (config != null && config.Laws != null && config.Laws.Length > 0)
+        if (lawsByShift == null) return;
+
+        foreach (ShiftLawSet shiftLaws in lawsByShift)
         {
-            foreach (LawEntry law in config.Laws)
-            {
-                if (law == null) continue;
-                _pool.Add(new LawData
-                {
-                    title = law.title,
-                    description = law.description,
-                    itemsToDiscard = law.itemsToDiscard ?? Array.Empty<string>()
-                });
-            }
+            if (shiftLaws == null || shiftLaws.laws == null) continue;
 
-            if (_pool.Count > 0) return;
+            var laws = new List<LawData>();
+            foreach (LawData law in shiftLaws.laws)
+                if (law != null) laws.Add(law);
+
+            if (laws.Count > 0) _lawsByShift[shiftLaws.shift] = laws;
         }
-
-        if (lawPool != null) _pool.AddRange(lawPool);
     }
 
     void OnEnable()
@@ -82,18 +82,22 @@ public class LawManager : MonoBehaviour
 
     void HandleShiftStart()
     {
-        if (_pool.Count == 0) return;
-        if (_activeLaws.Count >= _pool.Count) return;
+        var st = shiftTimer != null ? shiftTimer : ShiftTimer.Instance;
+        int shiftNumber = st != null ? st.ShiftNumber : 1;
 
-        LawData picked = null;
-        for (int i = 0; i < 100; i++)
+        _activeLaws.Clear();
+
+        int requiredCount = Mathf.Max(0, shiftNumber * 2);
+        if (_lawsByShift.TryGetValue(shiftNumber, out List<LawData> shiftLaws))
         {
-            var candidate = _pool[UnityEngine.Random.Range(0, _pool.Count)];
-            if (candidate != null && !_activeLaws.Contains(candidate)) { picked = candidate; break; }
+            for (int i = 0; i < shiftLaws.Count && _activeLaws.Count < requiredCount; i++)
+                AddLaw(shiftLaws[i]);
         }
-        if (picked == null) return;
 
-        AddLaw(picked);
+        if (_activeLaws.Count < requiredCount)
+            Debug.LogWarning($"[LawManager] Для смены {shiftNumber} настроено законов меньше, чем {requiredCount}.");
+
+        UpdateUI();
     }
 
     public void AddLaw(LawData law)
@@ -119,11 +123,6 @@ public class LawManager : MonoBehaviour
             if (i > 0) sb.AppendLine();
             sb.Append("• ");
             sb.Append(_activeLaws[i].title);
-            if (!string.IsNullOrEmpty(_activeLaws[i].description))
-            {
-                sb.Append(": ");
-                sb.Append(_activeLaws[i].description);
-            }
         }
         lawsText.text = sb.ToString();
     }

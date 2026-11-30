@@ -50,19 +50,25 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Scripts\PrefabSpawner.cs" />
+    <Compile Include="Assets\Scripts\MenuSpriteFader.cs" />
     <Compile Include="Assets\Scripts\BoxButtonManager.cs" />
     <Compile Include="Assets\Scripts\ToolInteractionManager.cs" />
+    <Compile Include="Assets\Scripts\GameSounds.cs" />
     <Compile Include="Assets\Scripts\ToolPickup.cs" />
     <Compile Include="Assets\Scripts\ShippingBin.cs" />
     <Compile Include="Assets\Scripts\ToolManager.cs" />
     <Compile Include="Assets\Scripts\VisitorSpawner.cs" />
     <Compile Include="Assets\Scripts\ShiftTimer.cs" />
+    <Compile Include="Assets\Scripts\BoxItemDescription.cs" />
     <Compile Include="Assets\Scripts\BoxFlipButton.cs" />
+    <Compile Include="Assets\Scripts\SettingsToggleObjects.cs" />
     <Compile Include="Assets\Scripts\OrbitCameraController.cs" />
     <Compile Include="Assets\Scripts\DraggableObject.cs" />
     <Compile Include="Assets\Scripts\BoxItem.cs" />
     <Compile Include="Assets\Scripts\HoverOutline.cs" />
     <Compile Include="Assets\Scripts\InteractiveObject.cs" />
+    <Compile Include="Assets\Scripts\SettingsToggleSave.cs" />
+    <Compile Include="Assets\Scripts\ItemDescriptionUI.cs" />
     <Compile Include="Assets\Scripts\ShiftEndManager.cs" />
     <Compile Include="Assets\Scripts\LawManager.cs" />
     <Compile Include="Assets\Scripts\ConfigManager.cs" />
@@ -71,10 +77,16 @@
     <Compile Include="Assets\Scripts\BoxController.cs" />
     <Compile Include="Assets\Scripts\ToolType.cs" />
     <Compile Include="Assets\Scripts\Visitor.cs" />
+    <Compile Include="Assets\Scripts\MenuManager.cs" />
     <Compile Include="Assets\Scripts\CurrencyManager.cs" />
     <Compile Include="Assets\Scripts\BillboardUI.cs" />
+    <Compile Include="Assets\Scripts\GamePause.cs" />
+    <Compile Include="Assets\Scripts\OpenURLButton.cs" />
+    <Compile Include="Assets\Scripts\AudioSourceVolume.cs" />
     <Compile Include="Assets\Scripts\SceneLoader.cs" />
     <Compile Include="Assets\Scripts\GameConfig.cs" />
+    <Compile Include="Assets\Scripts\MenuButton.cs" />
+    <Compile Include="Assets\Scripts\AudioSettingsSlider.cs" />
     <Compile Include="Assets\Scripts\Shutter.cs" />
   </ItemGroup>
   <ItemGroup>

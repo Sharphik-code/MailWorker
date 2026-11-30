@@ -32,6 +32,13 @@ public class BoxController : MonoBehaviour
     public float liftThreshold = 0.5f;
     public float requiredLiftTime = 4f;
 
+    [Header("Звуки")]
+    public AudioSource audioSource;
+    public AudioClip flipSound;
+    public AudioClip cutSound;
+    public AudioClip tapeSound;
+    public AudioClip itemsSpawnSound;
+
     [Header("UI")]
     public GameObject numberDisplayRoot;
     public Text numberDisplayText;
@@ -65,6 +72,8 @@ public class BoxController : MonoBehaviour
 
     void Awake()
     {
+        audioSource = GameSounds.Resolve(audioSource, this);
+
         if (ConfigManager.Instance != null)
         {
             var cfg = ConfigManager.Instance.Config.Box;
@@ -148,6 +157,7 @@ public class BoxController : MonoBehaviour
         if (State != BoxState.Closed) return;
         State = BoxState.Cut;
         SetSprite(cutSprite);
+        GameSounds.Play(cutSound, audioSource, transform);
     }
 
     public void OnTapeCompleted()
@@ -160,12 +170,16 @@ public class BoxController : MonoBehaviour
         IsValidContents = (problems.Count == 0);
         State = BoxState.Sealed;
         SetSprite(sealedSprite);
+        GameSounds.Play(tapeSound, audioSource, transform);
     }
 
     public void ToggleFlip()
     {
+        if (State != BoxState.Cut && State != BoxState.Flipped) return;
+
+        GameSounds.Play(flipSound, audioSource, transform);
         if (State == BoxState.Cut) FlipOpen();
-        else if (State == BoxState.Flipped) FlipBack();
+        else FlipBack();
     }
 
     void FlipOpen()
@@ -296,6 +310,8 @@ public class BoxController : MonoBehaviour
             Sprite sprite = ConfigAssetLoader.LoadSprite(type.spriteFile);
             if (sprite != null) ApplyItemSprite(go, sprite);
         }
+
+        GameSounds.Play(itemsSpawnSound, audioSource, transform);
     }
 
     void ApplyItemSprite(GameObject go, Sprite sprite)

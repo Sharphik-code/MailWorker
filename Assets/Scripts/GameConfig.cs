@@ -10,7 +10,7 @@ public class GameConfig
     public ShippingConfig Shipping = new ShippingConfig();
     public ItemEntry[] Items = new ItemEntry[0];
     public NpcEntry[] NPCs = new NpcEntry[0];
-    public LawEntry[] Laws = new LawEntry[0];
+    public string[] VisitorTextures = new string[0];
 }
 
 [System.Serializable]
@@ -49,6 +49,7 @@ public class ShiftConfig
     public float shiftDurationRealMinutes = 10f;
     public int startHour = 8;
     public int endHour = 18;
+    public int shiftNumber = 1;
 }
 
 [System.Serializable]
@@ -74,12 +75,4 @@ public class NpcEntry
     public string id = "Visitor";
     public string prefabResource = "";
     public string spriteFile = "";
-}
-
-[System.Serializable]
-public class LawEntry
-{
-    public string title = "Закон";
-    [TextArea(1, 4)] public string description = "";
-    public string[] itemsToDiscard = new string[0];
 }

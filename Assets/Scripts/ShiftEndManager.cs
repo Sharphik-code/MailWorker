@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
@@ -54,11 +55,23 @@ public class ShiftEndManager : MonoBehaviour
         int payCorrect = shippingBin != null ? shippingBin.rewardCorrect : 100;
         int penaltyIncorrect = shippingBin != null ? shippingBin.penaltyIncorrect : 150;
 
-        int earnings = (correct * payCorrect) - (incorrect * penaltyIncorrect);
+        List<int> changes = shippingBin != null ? shippingBin.moneyChanges : null;
+        int earnings = 0;
+        if (changes != null && changes.Count > 0)
+        {
+            foreach (int change in changes) earnings += change;
+        }
+        else
+        {
+            earnings = (correct * payCorrect) - (incorrect * penaltyIncorrect);
+        }
+
+        int startMoney = currencyManager != null ? currencyManager.Currency - earnings : 0;
+        string moneyLine = BuildMoneyLine(startMoney, changes);
 
         if (textCorrect != null) { textCorrect.text = $"Верно запечатано: {correct}"; textCorrect.gameObject.SetActive(false); }
         if (textIncorrect != null) { textIncorrect.text = $"Неверно запечатано: {incorrect}"; textIncorrect.gameObject.SetActive(false); }
-        if (textMoney != null) { textMoney.text = $"Зарплата: {earnings}$"; textMoney.gameObject.SetActive(false); }
+        if (textMoney != null) { textMoney.text = moneyLine; textMoney.gameObject.SetActive(false); }
 
         yield return new WaitForSeconds(1f);
         if (textCorrect != null) textCorrect.gameObject.SetActive(true);
@@ -80,5 +93,25 @@ public class ShiftEndManager : MonoBehaviour
             menuButton.onClick.RemoveAllListeners();
             menuButton.onClick.AddListener(() => SceneManager.LoadScene(menuSceneName));
         }
+    }
+
+    static string BuildMoneyLine(int startMoney, List<int> changes)
+    {
+        var parts = new List<string> { startMoney.ToString() };
+        int total = startMoney;
+
+        if (changes != null)
+        {
+            foreach (int change in changes)
+            {
+                parts.Add(change >= 0 ? $"+{change}" : change.ToString());
+                total += change;
+            }
+        }
+
+        string line = string.Concat(parts);
+        if (changes != null && changes.Count > 0) line += $" = {total}";
+
+        return $"Деньги: {line}$";
     }
 }

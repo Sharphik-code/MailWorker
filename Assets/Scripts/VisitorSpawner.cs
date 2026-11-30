@@ -12,11 +12,17 @@ public class VisitorSpawner : MonoBehaviour
     [Tooltip("Интервал между попытками найти коробку на сцене")]
     public float searchRetryInterval = 1f;
 
+    [Header("Текстуры посетителей")]
+    [Tooltip("Базовый пул спрайтов. Конфиг добавляет к нему свои текстуры.")]
+    public Sprite[] visitorSprites = new Sprite[0];
+
     [Header("Ставни")]
     public Shutter shutters;
 
     public Visitor CurrentVisitor { get; private set; }
     public bool IsShuttersOpen { get; private set; } = true;
+
+    private static readonly HashSet<string> RejectedBoxNumbers = new HashSet<string>();
 
     private Coroutine _spawnRoutine;
     private Visitor _leavingVisitor;
@@ -52,14 +58,22 @@ public class VisitorSpawner : MonoBehaviour
         while (string.IsNullOrEmpty(requestedBox))
         {
             BoxController[] boxes = UnityEngine.Object.FindObjectsByType<BoxController>(FindObjectsSortMode.None);
-            if (boxes.Length > 0)
+            var availableBoxes = new List<BoxController>();
+            foreach (BoxController box in boxes)
             {
-                BoxController randomBox = boxes[Random.Range(0, boxes.Length)];
+                if (box == null || string.IsNullOrEmpty(box.boxNumber)) continue;
+                if (RejectedBoxNumbers.Contains(box.boxNumber)) continue;
+                availableBoxes.Add(box);
+            }
+
+            if (availableBoxes.Count > 0)
+            {
+                BoxController randomBox = availableBoxes[Random.Range(0, availableBoxes.Count)];
                 requestedBox = randomBox.boxNumber;
             }
             else
             {
-                Debug.Log("[VisitorSpawner] На сцене нет коробок. Жду появления...");
+                Debug.Log("[VisitorSpawner] Нет коробок с подходящим номером. Жду появления...");
                 yield return new WaitForSeconds(searchRetryInterval);
             }
         }
@@ -84,7 +98,41 @@ public class VisitorSpawner : MonoBehaviour
         }
 
         CurrentVisitor.Setup(spawnPoint.position, targetPoint.position, requestedBox);
-        CurrentVisitor.ApplySprite(npc == null ? null : ConfigAssetLoader.LoadSprite(npc.spriteFile));
+        CurrentVisitor.ApplySprite(SelectVisitorSprite(npc));
+    }
+
+    private Sprite SelectVisitorSprite(NpcEntry npc)
+    {
+        var sprites = new List<Sprite>();
+        var added = new HashSet<Sprite>();
+
+        if (visitorSprites != null)
+        {
+            foreach (Sprite sprite in visitorSprites)
+                if (sprite != null && added.Add(sprite)) sprites.Add(sprite);
+        }
+
+        GameConfig config = ConfigManager.Instance != null ? ConfigManager.Instance.Config : null;
+        if (config != null)
+        {
+            if (config.VisitorTextures != null)
+            {
+                foreach (string path in config.VisitorTextures)
+                {
+                    Sprite sprite = ConfigAssetLoader.LoadSprite(path);
+                    if (sprite != null && added.Add(sprite)) sprites.Add(sprite);
+                }
+            }
+
+            if (npc != null)
+            {
+                Sprite legacySprite = ConfigAssetLoader.LoadSprite(npc.spriteFile);
+                if (legacySprite != null && added.Add(legacySprite)) sprites.Add(legacySprite);
+            }
+        }
+
+        if (sprites.Count == 0) return null;
+        return sprites[Random.Range(0, sprites.Count)];
     }
 
     private NpcEntry SelectNpc()
@@ -107,6 +155,10 @@ public class VisitorSpawner : MonoBehaviour
 
         if (CurrentVisitor != null)
         {
+            string rejectedBox = CurrentVisitor.RequestedBoxNumber;
+            if (!string.IsNullOrEmpty(rejectedBox))
+                RejectedBoxNumbers.Add(rejectedBox);
+
             CurrentVisitor.Leave();
             CurrentVisitor = null;
         }

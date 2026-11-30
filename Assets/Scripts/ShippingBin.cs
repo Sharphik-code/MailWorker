@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public class ShippingBin : MonoBehaviour
@@ -14,11 +15,15 @@ public class ShippingBin : MonoBehaviour
     public int correctBoxes = 0;
     public int incorrectBoxes = 0;
 
+    public List<int> moneyChanges = new();
+
     private BoxController _boxInZone;
     private float _timer = 0f;
 
     void Awake()
     {
+        moneyChanges.Clear();
+
         if (ConfigManager.Instance != null)
         {
             var cfg = ConfigManager.Instance.Config.Shipping;
@@ -55,6 +60,7 @@ public class ShippingBin : MonoBehaviour
                 if (isRightBox && isValid)
                 {
                     correctBoxes++;
+                    moneyChanges.Add(rewardCorrect);
                     Debug.Log("Успех: Верная посылка отправлена.");
                     Destroy(_boxInZone.gameObject);
                     _boxInZone = null;
@@ -64,6 +70,7 @@ public class ShippingBin : MonoBehaviour
                 else
                 {
                     incorrectBoxes++;
+                    moneyChanges.Add(-penaltyIncorrect);
                     Debug.Log("Ошибка: посетитель забрал неверную посылку.");
                     Destroy(_boxInZone.gameObject);
                     _boxInZone = null;
@@ -90,11 +97,13 @@ public class ShippingBin : MonoBehaviour
                 if (isRightBox && isValid)
                 {
                     incorrectBoxes++;
+                    moneyChanges.Add(-penaltyIncorrect);
                     Debug.Log("Штраф: Выброшена хорошая посылка!");
                 }
                 else
                 {
                     correctBoxes++;
+                    moneyChanges.Add(rewardCorrect);
                     Debug.Log("Успех: Выброшена плохая/чужая посылка.");
                 }
 

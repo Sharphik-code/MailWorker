@@ -11,6 +11,11 @@ public class Visitor : MonoBehaviour
     [Header("Реакция")]
     public float rejectionMessageDuration = 3f;
 
+    [Header("Звуки")]
+    public AudioSource audioSource;
+    public AudioClip footstepSound;
+    public float footstepVolume = 1f;
+
     [HideInInspector] public string RequestedBoxNumber;
 
     private Vector3 _spawnPos;
@@ -20,6 +25,11 @@ public class Visitor : MonoBehaviour
     private bool _showingResultMessage = false;
     private Coroutine _takePackageRoutine;
 
+    void Awake()
+    {
+        audioSource = GameSounds.Resolve(audioSource, this);
+    }
+
     public void Setup(Vector3 spawn, Vector3 target, string requestedBox)
     {
         _spawnPos = spawn;
@@ -27,6 +37,7 @@ public class Visitor : MonoBehaviour
         RequestedBoxNumber = requestedBox;
         transform.position = spawn;
 
+        PlayFootstep();
         if (descriptionPanel != null) descriptionPanel.SetActive(false);
     }
 
@@ -62,6 +73,12 @@ public class Visitor : MonoBehaviour
         }
     }
 
+    private void PlayFootstep()
+    {
+        if (footstepSound == null) return;
+        GameSounds.Play(footstepSound, audioSource, transform, footstepVolume);
+    }
+
     public void Leave()
     {
         if (_takePackageRoutine != null)
@@ -72,6 +89,7 @@ public class Visitor : MonoBehaviour
 
         if (_isLeaving) return;
         _isLeaving = true;
+        PlayFootstep();
         if (descriptionPanel != null) descriptionPanel.SetActive(false);
     }
 

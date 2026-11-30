@@ -40,22 +40,38 @@ public class InteractiveObject : MonoBehaviour
     {
         if (_isOpen && closeOnCameraRotate && !OrbitCameraController.IsAligned)
             Hide();
-    }
 
-    void OnMouseDown()
-    {
+        if (!Input.GetMouseButtonDown(1)) return;
         if (ToolManager.Instance != null && ToolManager.Instance.IsHoldingTool) return;
         if (DraggableObject.IsDragging) return;
         if (requireAlignedCamera && !OrbitCameraController.IsAligned) return;
+        if (!IsMouseOverThisObject()) return;
 
-        if (closeOnSecondClick && _isOpen) { Hide(); return; }
-        Show();
+        if (closeOnSecondClick && _isOpen) Hide();
+        else Show();
+    }
+
+    bool IsMouseOverThisObject()
+    {
+        Camera cam = Camera.main;
+        if (cam == null) return false;
+
+        Vector2 point2D = cam.ScreenToWorldPoint(Input.mousePosition);
+        Collider2D hit2D = Physics2D.OverlapPoint(point2D);
+        if (hit2D != null)
+            return hit2D.GetComponentInParent<InteractiveObject>() == this;
+
+        Ray ray = cam.ScreenPointToRay(Input.mousePosition);
+        if (!Physics.Raycast(ray, out var hit, 200f)) return false;
+
+        return hit.collider.GetComponentInParent<InteractiveObject>() == this;
     }
 
     public void Show()
     {
         if (_currentlyOpen != null && _currentlyOpen != this)
             _currentlyOpen.Hide();
+        BoxItemDescription.HideCurrent();
         _currentlyOpen = this;
 
         if (descriptionPanel != null) descriptionPanel.SetActive(true);
@@ -76,5 +92,10 @@ public class InteractiveObject : MonoBehaviour
     public void Toggle()
     {
         if (_isOpen) Hide(); else Show();
+    }
+
+    public static void HideCurrent()
+    {
+        if (_currentlyOpen != null) _currentlyOpen.Hide();
     }
 }

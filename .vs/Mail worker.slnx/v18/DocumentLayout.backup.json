@@ -3,32 +3,39 @@
   "WorkspaceRootPath": "D:\\Mail Worker\\Mail worker\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\shiftendmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\shiftendmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\visitorspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\visitorspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\visitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\visitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\shutter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\shutter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\gameconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gameconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\configmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\configmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sharphik\\AppData\\LocalLow\\DefaultCompany\\Mail Worker\\GameConfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\boxbuttonmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\boxbuttonmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\shippingbin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\shippingbin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\draggableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\draggableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\boxflipbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\boxflipbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\boxcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\boxcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\billboardui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\billboardui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\trashbin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\trashbin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\shiftendmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\shiftendmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\orbitcameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -39,12 +46,28 @@
       "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\toolinteractionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\toolmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\toolmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\shifttimer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\shifttimer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\boxbuttonmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\boxbuttonmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\boxcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\boxcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\draggableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\draggableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\boxflipbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\boxflipbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\trashbin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\trashbin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\toolmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\toolmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\interactiveobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -63,10 +86,6 @@
       "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\boxitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\shifttimer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\shifttimer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\sceneloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\sceneloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -77,6 +96,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\tooltype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\tooltype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\mail worker\\mail worker\\assets\\scripts\\billboardui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\billboardui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -86,63 +109,123 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ShiftEndManager.cs",
-              "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\ShiftEndManager.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\ShiftEndManager.cs",
-              "ToolTip": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\ShiftEndManager.cs",
-              "RelativeToolTip": "Assets\\Scripts\\ShiftEndManager.cs",
-              "ViewState": "AgIAAEEAAAAAAAAAAAAAAFMAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-27T16:19:03.509Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ShippingBin.cs",
-              "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\ShippingBin.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\ShippingBin.cs",
-              "ToolTip": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\ShippingBin.cs",
-              "RelativeToolTip": "Assets\\Scripts\\ShippingBin.cs",
-              "ViewState": "AgIAACgAAAAAAAAAAAAswDIAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-27T16:16:46.117Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "BillboardUI.cs",
-              "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\BillboardUI.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\BillboardUI.cs",
-              "ToolTip": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\BillboardUI.cs",
-              "RelativeToolTip": "Assets\\Scripts\\BillboardUI.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T16:58:43.05Z",
+              "Title": "GameConfig.json",
+              "DocumentMoniker": "C:\\Users\\Sharphik\\AppData\\LocalLow\\DefaultCompany\\Mail Worker\\GameConfig.json",
+              "ToolTip": "C:\\Users\\Sharphik\\AppData\\LocalLow\\DefaultCompany\\Mail Worker\\GameConfig.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-28T14:33:06.58Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
+              "Title": "ConfigManager.cs",
+              "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\ConfigManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ConfigManager.cs",
+              "ToolTip": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\ConfigManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ConfigManager.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAqwE4AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T14:16:14.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GameConfig.cs",
+              "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\GameConfig.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameConfig.cs",
+              "ToolTip": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\GameConfig.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameConfig.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAcwA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T14:14:54.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Shutter.cs",
+              "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\Shutter.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Shutter.cs",
+              "ToolTip": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\Shutter.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Shutter.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA8wCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T12:39:07.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Visitor.cs",
+              "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\Visitor.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Visitor.cs",
+              "ToolTip": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\Visitor.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Visitor.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAxwFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T11:42:21.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VisitorSpawner.cs",
+              "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\VisitorSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\VisitorSpawner.cs",
+              "ToolTip": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\VisitorSpawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\VisitorSpawner.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAswJsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T11:41:01.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ShiftEndManager.cs",
+              "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\ShiftEndManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ShiftEndManager.cs",
+              "ToolTip": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\ShiftEndManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ShiftEndManager.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAA6wFMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T16:19:03.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ShippingBin.cs",
+              "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\ShippingBin.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ShippingBin.cs",
+              "ToolTip": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\ShippingBin.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ShippingBin.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAUwD0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T16:16:46.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "BoxController.cs",
               "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\BoxController.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\BoxController.cs",
               "ToolTip": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\BoxController.cs",
               "RelativeToolTip": "Assets\\Scripts\\BoxController.cs",
-              "ViewState": "AgIAAPkAAAAAAAAAAAAwwAsBAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAMcAAAAAAAAAAAAwwHQBAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T15:54:43.472Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-25T15:54:43.472Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 18,
               "Title": "LawManager.cs",
               "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\LawManager.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\LawManager.cs",
@@ -154,7 +237,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 15,
               "Title": "TrashBin.cs",
               "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\TrashBin.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\TrashBin.cs",
@@ -166,7 +249,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 19,
               "Title": "ToolPickup.cs",
               "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\ToolPickup.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\ToolPickup.cs",
@@ -178,7 +261,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 20,
               "Title": "BoxItem.cs",
               "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\BoxItem.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\BoxItem.cs",
@@ -190,31 +273,31 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 6,
               "Title": "BoxButtonManager.cs",
               "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\BoxButtonManager.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\BoxButtonManager.cs",
               "ToolTip": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\BoxButtonManager.cs",
               "RelativeToolTip": "Assets\\Scripts\\BoxButtonManager.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAqwB0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wB0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-25T15:41:23.364Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 10,
               "Title": "ToolInteractionManager.cs",
               "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\ToolInteractionManager.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\ToolInteractionManager.cs",
               "ToolTip": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\ToolInteractionManager.cs",
               "RelativeToolTip": "Assets\\Scripts\\ToolInteractionManager.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAH8AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-25T15:41:20.971Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 16,
               "Title": "ToolManager.cs",
               "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\ToolManager.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\ToolManager.cs",
@@ -226,19 +309,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 11,
               "Title": "ShiftTimer.cs",
               "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\ShiftTimer.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\ShiftTimer.cs",
               "ToolTip": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\ShiftTimer.cs",
               "RelativeToolTip": "Assets\\Scripts\\ShiftTimer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAA1AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-24T13:19:57.56Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 13,
               "Title": "DraggableObject.cs",
               "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\DraggableObject.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\DraggableObject.cs",
@@ -246,12 +329,11 @@
               "RelativeToolTip": "Assets\\Scripts\\DraggableObject.cs",
               "ViewState": "AgIAAPAAAAAAAAAAAAAAAAoBAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T08:34:09.288Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-24T08:34:09.288Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 17,
               "Title": "InteractiveObject.cs",
               "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\InteractiveObject.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\InteractiveObject.cs",
@@ -263,7 +345,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 21,
               "Title": "SceneLoader.cs",
               "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\SceneLoader.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\SceneLoader.cs",
@@ -275,7 +357,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 22,
               "Title": "HoverOutline.cs",
               "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\HoverOutline.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\HoverOutline.cs",
@@ -287,19 +369,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
               "Title": "OrbitCameraController.cs",
               "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\OrbitCameraController.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\OrbitCameraController.cs",
               "ToolTip": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\OrbitCameraController.cs",
               "RelativeToolTip": "Assets\\Scripts\\OrbitCameraController.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAA7wHAAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-24T12:07:08.061Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 23,
               "Title": "ToolType.cs",
               "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\ToolType.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\ToolType.cs",
@@ -311,7 +393,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 14,
               "Title": "BoxFlipButton.cs",
               "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\BoxFlipButton.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\BoxFlipButton.cs",
@@ -319,8 +401,19 @@
               "RelativeToolTip": "Assets\\Scripts\\BoxFlipButton.cs",
               "ViewState": "AgIAAEkAAAAAAAAAAAAAAFoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T16:05:16.093Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-26T16:05:16.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BillboardUI.cs",
+              "DocumentMoniker": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\BillboardUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BillboardUI.cs",
+              "ToolTip": "D:\\Mail Worker\\Mail worker\\Assets\\Scripts\\BillboardUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BillboardUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T11:39:27.524Z"
             }
           ]
         }
