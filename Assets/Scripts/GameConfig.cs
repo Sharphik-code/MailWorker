@@ -16,7 +16,7 @@ public class GameConfig
 [System.Serializable]
 public class OrbitConfig
 {
-    public float edgeZone = 0.2f;
+    public float edgeZone = 0.05f;
     public float maxRotationSpeed = 400f;
     public float speedSmooth = 20f;
     public float snapSmooth = 20f;

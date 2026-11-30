@@ -16,13 +16,16 @@ public static class AudioSettings
     const string MusicKey = "MailWorker.Audio.Music";
     const string SoundKey = "MailWorker.Audio.Sound";
 
+    const float DefaultMusicVolume = 0.2f;
+    const float DefaultSoundVolume = 0.2f;
+
     static bool _loaded;
     static float _master = 1f;
-    static float _music = 1f;
-    static float _sound = 1f;
+    static float _music = DefaultMusicVolume;
+    static float _sound = DefaultSoundVolume;
     static float _pendingMaster = 1f;
-    static float _pendingMusic = 1f;
-    static float _pendingSound = 1f;
+    static float _pendingMusic = DefaultMusicVolume;
+    static float _pendingSound = DefaultSoundVolume;
 
     public static event Action Changed;
 
@@ -106,8 +109,8 @@ public static class AudioSettings
         _loaded = true;
 
         _master = PlayerPrefs.GetFloat(MasterKey, 1f);
-        _music = PlayerPrefs.GetFloat(MusicKey, 1f);
-        _sound = PlayerPrefs.GetFloat(SoundKey, 1f);
+        _music = PlayerPrefs.GetFloat(MusicKey, DefaultMusicVolume);
+        _sound = PlayerPrefs.GetFloat(SoundKey, DefaultSoundVolume);
         _pendingMaster = _master;
         _pendingMusic = _music;
         _pendingSound = _sound;
